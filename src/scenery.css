@@ -1,0 +1,81 @@
+#hud .field{display:none;align-items:center;padding:6px;gap:3px}
+.vista #hud .field{display:flex}
+.vista #hud :is(.explore,.resources,.cam,.chronicle,.powers,#alerts,#placenames){display:none}
+#hud #vistaHead{left:50%;transform:translateX(-50%);top:var(--pad);padding:6px 7px}
+#hud #where{flex-direction:column;min-width:178px;line-height:1.12}
+#where small{font-size:10px;letter-spacing:2.2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+#where strong{font:550 21px/1.16 var(--display)}
+#hud .field button:not(.icon-btn):not(#where){gap:7px;padding:7px 13px;font:580 17px/1.3 var(--display)}
+.field button svg{color:#e5c181}
+#vistaHead .to-table,#vistaNav>button:first-child,#post>button:first-child{border-right:1px solid #c19c5d55}
+#hud #vistaNav,#hud #post{bottom:var(--pad);min-height:54px}
+#hud #vistaNav{left:var(--pad)}
+#dial{display:inline-flex}
+#walkSteps{display:flex}
+#post{right:var(--pad)}
+.vista.inspecting #hud #post{display:none}
+#hud .explore [data-act="vista:shore"] svg{color:#a7d9ca}
+.vista #world canvas{cursor:move}
+@media(max-width:1080px){
+ .vista #hud #vistaHead{left:52%}
+ #hud #where{min-width:150px}
+ #where strong{font-size:18px}
+}
+@media(max-width:940px){
+ .vista #hud #vistaHead{top:var(--pad);left:var(--pad);transform:none}
+ .vista #hud .identity{display:none}
+ .vista #hud #return-town{top:calc(var(--pad) + 65px)}
+ #hud #walkSteps .icon-btn{width:28px}
+ #hud #vistaNav{min-height:45px;gap:0;padding:3px}
+ #hud #post{min-height:45px;padding:3px}
+ #hud #post span{display:none}
+ #hud .field button:not(.icon-btn):not(#where){padding:6px 9px;font-size:15px}
+}
+@media(max-width:760px){
+ .vista #hud #post,.vista #hud #vistaNav{bottom:calc(var(--pad) + 59px)}
+ .vista #hud #vistaHead{left:50%;transform:translateX(-50%)}
+ .vista #hud .utilities{display:none}
+ .vista.inspecting #hud .field,.vista.inspecting #hud #return-town{display:none}
+ #hud #vistaHead{min-width:min(90%,330px);justify-content:space-between}
+ #hud #where{min-width:120px}
+ #hud .explore button{padding-inline:5px}
+}
+@media(max-width:650px){
+ #hud .explore{width:calc(100% - 2*var(--pad))}
+ #hud .explore button{gap:3px;font-size:14px;padding-inline:4px}
+ #hud .explore button svg{width:14px}
+}
+@media(max-width:425px){
+ #hud .explore button{font-size:15px}
+ #hud .explore button:not(:first-child) svg{display:none}
+ #hud .explore button{padding-inline:3px}
+}
+@media(max-width:362px){
+ #hud .explore button{font-size:13.5px}
+ #hud #vistaHead .icon-btn{width:24px}
+ #hud #where strong{font-size:16px}
+}
+.valley-chart{position:relative;margin:5px 0 11px;border:1px solid #d8ba79;border-radius:6px;overflow:hidden;box-shadow:0 3px 9px #0004}
+.valley-chart img{display:block;width:100%;aspect-ratio:60/49}
+.valley-chart button{position:absolute;transform:translate(-50%,-50%);width:29px;height:29px}
+.valley-chart i,.valley-stops i{display:grid;place-items:center;width:21px;height:21px;background:#173b37;border:1px solid #eed5a1;box-shadow:0 0 0 1px #49311d,0 2px 4px #321d15a6;border-radius:50%;font:680 12px var(--body);color:#fff1ca;flex-shrink:0}
+.valley-chart button:hover i,.valley-chart button[aria-current] i,.valley-stops button:hover i,.valley-stops button[aria-current] i{background:#993d26;color:white;transform:scale(1.16)}
+.valley-stops{display:grid;grid-template-columns:1fr 1fr;gap:2px 7px}
+.valley-stops button{gap:7px;justify-content:flex-start;text-align:left;font:540 15px/1.05 var(--display);padding:6px 0;min-height:35px;border-bottom:1px solid #dcb98126}
+.valley-stops i{border-color:#c7ae7978;box-shadow:none;color:#d3b379;font-size:11px}
+.valley-stops [aria-current] span{color:#ffda8a}
+@media(min-width:1000px){#panel:has(.valley-chart){width:393px}}
+@media(max-width:650px){#panel:has(.valley-chart){max-height:81dvh}.valley-stops button{font-size:14px}}
+#hud #ride{border-left:1px solid #c19c5d55}
+@media(max-width:380px){#hud #ride{padding-inline:7px}#hud #ride svg{display:none}#hud #post .icon-btn{width:28px}}
+#hud:has(#return-town) #notice{top:auto;bottom:calc(var(--pad) + 75px)}
+@media(max-width:760px){.vista #hud:has(#return-town) #notice{bottom:calc(var(--pad) + 123px)}}
+
+#hud .explore #sky-button.travelling{color:#ffdf98;background:linear-gradient(150deg,#508f834d,#38718920)}
+#hud #sky-button svg{color:#90e4dd}
+#hud .field button[hidden]{display:none}
+@media(max-width:840px){#hud .explore button{padding-inline:4px;gap:4px}}
+@media(max-width:650px){#hud .explore button{padding-inline:3px;gap:3px}}
+@media(max-width:545px){#hud .explore button svg{display:none}}
+@media(max-width:390px){#hud .explore button{font-size:13.3px;padding-inline:2px}}
+@media(max-width:353px){#hud .explore button{font-size:12px;padding-inline:1px}}

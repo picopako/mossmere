@@ -1,0 +1,20 @@
+.marsh-art{display:block;width:100%;border-radius:8px;margin:7px 0 12px;border:1px solid #b4a77648}
+.marsh-card{width:100%;display:flex;flex-direction:column;align-items:stretch;overflow:hidden;border-radius:9px;margin:7px 0;background:#0b191b61;border:1px solid #9b94714d;text-align:left}
+.marsh-card .marsh-art{border-radius:0;border:0;margin:0}
+.marsh-card:hover{background:#263732;border-color:#c6ad6d}
+.marsh-title{display:flex;align-items:center;justify-content:space-between;font:560 21px/1.15 var(--display);color:#f5e4ba;padding:11px 13px 0}
+.marsh-detail{color:#d5dcc8;font:600 13px/1.4 var(--body);display:block;padding:9px 13px 12px}
+.marsh-card small,.marsh-span small,.marsh-entry small{display:block;font:530 12px/1.45 var(--body);color:#b3bfae}
+.marsh-feather{display:inline-block;width:8px;height:12px;transform:rotate(38deg);background:var(--tone);border:1px solid #efedd260;margin:0 10px 0 2px;border-radius:95% 20% 70% 24%}
+.marsh-entry{padding-block:10px;border-bottom:1px solid #cebc942a}
+.marsh-entry strong{font:560 18px/1.24 var(--display);display:block;color:#e1c996;margin-top:2px}
+#panel .marsh-entry p{font-size:13px;margin:4px 0 2px}
+.marsh-level{display:grid;grid-template-columns:90px 1fr 42px;align-items:center;gap:8px;font-size:13px;color:var(--cream);margin:8px 0}
+.marsh-level b{text-align:right}
+.marsh-level meter{height:8px;width:100%;border:0;background:#091418a8;border-radius:6px;overflow:hidden}
+.marsh-level meter::-webkit-meter-bar{background:transparent;border:0;height:8px}
+.marsh-level meter::-webkit-meter-optimum-value{background:var(--tone);border-radius:6px}
+.marsh-level meter::-moz-meter-bar{background:var(--tone);border-radius:6px}
+.marsh-spark{height:38px;display:flex;align-items:end;gap:3px;border-bottom:1px solid #c6b68b66;background:linear-gradient(transparent 48%,#b5ab842e 50%,transparent 52%);margin-top:12px}
+.marsh-spark span{border-radius:2px 2px 0 0;background:linear-gradient(180deg,var(--tone),#5c7773);flex:1}
+.marsh-span{display:flex;justify-content:space-between;margin:3px 0 8px}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.netlify/
+*.zip
+generated_images/
+.env*
+
+# Netlify transfer links are private.
+Mossmere*claim*.md
+Mossmere*-offline.html
+
+# Keep large release downloads out of Git history.
+Mossmere*.mp4
+Mossmere*.bundle
+*.log
+.DS_Store

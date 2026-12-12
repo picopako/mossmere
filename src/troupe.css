@@ -1,0 +1,7 @@
+#panel .stage-bill{background:#14272d;border:1px solid #b19155a6;border-radius:10px;overflow:hidden;text-align:center;margin:14px 0}
+#panel .stage-bill svg{width:100%;height:auto;display:block}
+#panel .stage-bill div{padding:12px 12px 15px;background:linear-gradient(90deg,#281c20,#46242a,#281c20);border-top:2px solid #b68b58}
+#panel .stage-bill b{display:block;font:560 23px/1.07 var(--display);text-wrap:balance;color:#ffe6b4}
+#panel .stage-bill small{display:block;font:680 11px var(--body);text-transform:uppercase;letter-spacing:2px;margin-bottom:7px;color:#cba069}
+#panel .stage-notes{padding:1px 14px;margin-bottom:8px;border-left:2px solid #bb9055;background:#31423c89}
+#panel .stage-notes p{font-size:14px;line-height:1.45;margin:8px 0;color:#dddcca}

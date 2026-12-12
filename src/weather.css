@@ -1,0 +1,46 @@
+.weather-panel{background:linear-gradient(140deg,#304c4e95,#14292b9e);border:1px solid #88a59947;border-radius:9px;margin:5px 0 12px;padding:12px 8px}
+.weather-head,.sun-hours,.five-days{display:flex;align-items:center}
+.weather-head{padding:0 8px;gap:9px}
+.weather-head svg,.sun-hours svg,.forecast-day svg{color:#ebcc82}
+.weather-head b{font:550 29px var(--display);line-height:1}
+.weather-head div{margin-left:auto;font-size:14px;font-weight:660;text-align:right}
+.weather-head small,.water-history small{display:block;color:#b5c6c0;font:520 12px var(--body)}
+.sun-hours{gap:6px;padding:11px 8px 12px;color:#dfdac3;font-size:13px}
+.sun-hours span{height:2px;flex:1;background:linear-gradient(90deg,#95c0d6,#ffdf90,#f2ad67,#cee0d7);opacity:.65}
+.five-days{border-top:1px solid #abb9a936;padding-top:9px}
+.forecast-day{flex:1;text-align:center;font-size:11.5px}
+.forecast-day small,.forecast-day span{display:block;font-size:11.5px;color:#d5ded6}
+.forecast-day svg{margin:6px auto}
+.forecast-day b{display:block;margin-top:4px;font-size:12px}
+.forecast-day i{color:#a9c4cb}
+.water-history{margin:12px 0 14px}
+.water-history figcaption{display:flex;justify-content:space-between;font-size:14px}
+.water-history svg{width:100%}
+.sky-diary{border:1px solid #819eab54;margin:14px 0 7px;border-radius:10px;background:linear-gradient(132deg,#1c3239,#12212b);overflow:hidden}
+.moon-plate{position:relative;isolation:isolate;min-height:74px;aspect-ratio:3.66;display:flex;align-items:center}
+.moon-plate>svg{width:100%;height:100%;position:absolute;inset:0;z-index:-1}
+.moon-count{padding-left:max(83px,29%);padding-bottom:6px}
+.moon-count b,.sky-diary>strong{display:block;font:570 20px/1.2 var(--display);color:#ffedc5;margin-bottom:3px}
+.moon-count small,.next-stars{font:600 12px var(--body);color:#b9d1d7}
+.next-stars,.next-stars span:first-child{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.next-stars{padding:10px 12px 0}
+.next-stars svg{color:#e4bb7a}
+.sky-diary>strong{padding:4px 12px 7px;margin:0;font-size:18px}
+.sky-diary>button{width:100%;justify-content:space-between;padding:9px 12px;gap:7px;color:#e6cc95;border-top:1px solid #8bb1bc36;font:660 13px var(--body)}
+.sky-diary>button:hover{background:#efddab13;color:#ffedc3}
+@media(max-width:370px){.moon-count b{font-size:17px}.moon-count small{font-size:11px}}
+.sky-diary>.eclipse-watch{display:flex;align-items:center;gap:11px;padding-block:12px;text-align:left;background:linear-gradient(113deg,#292d42,#131d2e)}
+.eclipse-watch>span:nth-child(2){flex:1}
+.eclipse-watch b{display:block;font:580 18px/1.16 var(--display);color:#ffedc5}
+.eclipse-watch small{display:block;margin-top:3px;font:580 12px/1.35 var(--body);color:#c2d1d6}
+.eclipse-seal{display:block;position:relative;width:37px;height:37px;border-radius:50%;background:repeating-conic-gradient(from 4deg,#f5d8a49c 0 1deg,transparent 3deg 10deg);border:1px solid #dfc58445}
+.eclipse-seal:before,.eclipse-seal:after{position:absolute;content:'';border-radius:50%}
+.eclipse-seal:before{inset:6px;background:#0e1523;box-shadow:0 0 0 1.5px #f8efc8,0 0 6px 1px #f4ae6c,0 0 13px 3px #dfb48d69}
+.eclipse-seal:after{width:3px;height:3px;left:6px;top:7px;background:white;box-shadow:0 0 6px 2px #fffad1}
+.sky-diary>.aurora-watch{display:flex;align-items:center;gap:11px;padding-block:12px;text-align:left;background:linear-gradient(120deg,#203241,#112932)}
+.aurora-watch>span{flex:1}
+.aurora-watch>svg:first-child{flex:none}
+.aurora-watch b{display:block;font:580 18px/1.16 var(--display);color:#ffedc5}
+.aurora-watch small{display:block;margin-top:3px;font:580 12px/1.35 var(--body);color:#c2d1d6}
+.aurora-watch[data-visible=true] small{color:#90eacb}
+.aurora-watch[data-visible=true]>svg:first-child{filter:drop-shadow(0 0 6px #55deba70)}

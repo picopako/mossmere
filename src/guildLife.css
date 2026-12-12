@@ -1,0 +1,6 @@
+.gl-order-card progress{display:block;width:100%;height:7px;margin:10px 0 7px}
+.gl-order-card small svg{margin-right:4px;vertical-align:-2px}
+.gl-note button.entry{margin-top:5px;padding:6px 1px;border-bottom:0;color:var(--gold);font-size:13px}
+.gl-piece p button{color:var(--gold);text-decoration:underline;text-underline-offset:3px;font-size:inherit}
+#roomLife .gl-order{max-width:100%;overflow:hidden}
+#roomLife .gl-order span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

@@ -1,0 +1,21 @@
+.sea-chart{
+ position:relative;isolation:isolate;overflow:hidden;border:1px solid #ac965c67;border-radius:10px;
+ margin:12px 0 6px;height:clamp(166px,22vh,223px);background:radial-gradient(ellipse at 50% 50%,#164655,#102a38 63%,#0f202d)
+}
+.sea-chart:before{content:'';position:absolute;inset:5px;pointer-events:none;background:repeating-radial-gradient(ellipse at 48% 115%,transparent 0 8px,#b0cfb810 8px,transparent 10px,transparent 14px);border:1px solid #dec58822;border-radius:7px;z-index:-1}
+.sea-chart>svg{width:100%;height:100%;pointer-events:none}
+.sea-chart>svg>*{vector-effect:non-scaling-stroke}
+.sea-chart polygon,.sea-chart path{fill:#7fc7c522;stroke:#92bbbd4f}
+.sea-chart .visited{fill:#90d4bd40;stroke:#b7e1cd8a}
+.sea-chart polyline{fill:none;stroke:#b5d5d552;stroke-width:1.2;stroke-dasharray:3 4}
+.sea-chart polyline.chosen{stroke:#f2d7a8b0}
+.sea-chart polyline.outbound{stroke:#e7ba71;stroke-dasharray:none;stroke-width:2}
+.sea-chart .sea-stop{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border:1px solid #abcbd28c;border-radius:50%;background:#102937;color:#b2cdd6;box-shadow:0 2px 5px #031017ab}
+.sea-chart .sea-stop.seen{background:#185453;color:#b9f8db;border-color:#78bcb1}
+.sea-chart .sea-stop.lit{background:#3f3933;color:#ffde93;border-color:#ecc589;box-shadow:0 0 10px #ffc85d54}
+.sea-chart .sea-stop.port{border-radius:8px;color:#edd49c;border-color:#d4b978}
+.sea-chart .sea-stop:hover,.sea-chart .sea-stop.here{background:#f5d699;border-color:#ffebc7;color:#102936}
+.sea-chart .sea-stop:active{transform:translate(-50%,-50%) scale(.95)}
+.sea-chart .sea-boat{width:9px;height:9px;background:#fff7d5;border:1px solid #fece7a;box-shadow:0 0 6px 2px #ffd69c91;position:absolute;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none}
+.sea-ledger{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;color:#a8ddce;font-size:12px;padding:8px 0;margin-bottom:5px;border-bottom:1px solid #d2af702c}
+@media(max-width:370px){.sea-chart .sea-stop{width:26px;height:26px}.sea-ledger{font-size:11px}}

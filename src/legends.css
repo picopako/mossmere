@@ -1,0 +1,26 @@
+.lore-tabs{display:flex;align-items:center;gap:4px;border:1px solid #b7a06a43;padding:3px;border-radius:9px;margin:5px 0 15px;background:#09161588}
+.lore-tabs button{font-size:14px;font-weight:650;flex:1;padding:6px 4px;border-radius:6px;color:#ded5bc}
+.lore-tabs [aria-pressed=true]{background:linear-gradient(160deg,#f0d49c,#cfaa71);color:#182621;font-weight:800}
+.specimens{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.specimen{display:flex;flex-direction:column;min-width:0;height:146px;align-items:stretch;border:1px solid #c9aa6244;border-radius:8px;background:linear-gradient(150deg,#ffffff04,#08141477);padding:5px 3px 10px}
+.specimen:hover{border-color:#e6c890ab;background-color:#5e57343d}
+.bestiary-model{height:96px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 66%,#bc994136,transparent 68%)}
+.bestiary-model canvas{width:114px;height:95px;filter:drop-shadow(0 6px 4px #070b0bb3)}
+.bestiary-model.plate{height:190px}
+.bestiary-model.plate canvas{width:223px;height:186px}
+.specimen strong{font:570 17px/1.16 var(--display);color:#ffefcc}
+.specimen small{color:#bdbaa5;font-size:12px}
+.arcane h3,.inside p.relic{display:flex;gap:8px;align-items:center}
+.arcane p{color:#c6c6af;margin:4px 0 2px}
+.memory{margin:12px 0 4px;border-left:1px solid #cdb77a80;padding-left:13px}
+.memory small{color:#d6b77b;font-size:12px}
+.memory p{margin:2px 0 0}
+.shortcuts{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #c7b88138;margin-top:6px;padding-top:8px;gap:6px}
+.shortcuts button{display:flex;gap:6px;align-items:center;color:#edd8ad;font:580 15px var(--display);padding:1px}
+.shortcuts button:hover{color:#fff0ce}.shortcuts button:nth-child(2) svg{color:#f3a4a0}.shortcuts button:last-child svg{color:#c2b1f4}
+.shortcuts svg{color:#edc265}
+.closed .shortcuts{display:none}
+@media(max-width:1260px){.shortcuts button{font-size:14px;gap:4px}.shortcuts{gap:4px}}
+@media(max-width:650px){.shortcuts button{font-size:13px;gap:4px}.shortcuts{padding-top:6px;margin-top:3px}.shortcuts svg{display:none}.specimen{height:129px}.bestiary-model{height:81px}.bestiary-model canvas{height:80px;width:96px}}
+@media(max-width:350px){.shortcuts button{font-size:12px}.shortcuts{gap:2px}}
+@media(max-height:550px){.shortcuts{padding-top:4px;margin-top:3px}.story:nth-child(2){display:none}}

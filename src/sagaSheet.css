@@ -1,0 +1,159 @@
+/* The left page holds a live comparison or a frontispiece, the right a
+   table of contents. Both use photographs taken in the simulation. */
+#moments .saga-home{padding:clamp(24px,2.6vw,48px) var(--margin) 85px;background:radial-gradient(ellipse at 25% 10%,#32403465,transparent 54%)}
+.saga-lede{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(335px,1fr);gap:clamp(22px,2.9vw,62px);align-items:stretch}
+.saga-hero,.saga-row button,.year-glass{position:relative;isolation:isolate;overflow:hidden;border-radius:13px;border:1px solid #dbb9775e;box-shadow:0 7px 21px #0003;background:#0b1918}
+.saga-hero{display:flex;justify-content:flex-end;flex-direction:column;min-height:clamp(450px,37vw,610px)}
+.saga-scene,.saga-row img,.year-glass img{width:100%;height:100%;inset:0;position:absolute;object-fit:cover;z-index:-2}
+.saga-scene{animation:ink-appear .34s ease-out;object-position:50% 25%}
+.saga-hero:not(.has-glass):after,.saga-row button:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 22%,#06121161 46%,#091614eb 79%,#0b1918)}
+.saga-story{padding:clamp(22px,2.6vw,46px);text-shadow:0 1px 10px #06110f77}
+#moments .saga-story h2{font:540 clamp(42px,4vw,75px)/1.02 var(--display);letter-spacing:-.022em;margin:9px 0 12px;text-wrap:balance}
+#moments .saga-story p{color:#e1e8dd;max-width:580px;line-height:1.52;font-size:clamp(15px,1.09vw,18px);text-wrap:pretty}
+.saga-story .cover-act{margin-top:21px}
+.saga-story .cover-act small{font-size:13px;letter-spacing:.35px;font-weight:660;color:#c2cec3;margin-left:6px}
+.saga-parts{display:flex;flex-direction:column}
+.saga-parts header,.saga-parts li,.saga-chapter,.saga-new,.years-picker,.years-tags,.years-stats{display:flex;align-items:center}
+.saga-parts header{justify-content:space-between;padding:2px 0 15px;border-bottom:1px solid #edd49a42}
+.saga-parts header svg,.saga-parts header span{color:#d7bb85;font-size:13px;font-weight:610}
+.saga-parts h3,.saga-shelf h3{font:530 clamp(28px,2vw,38px)/1.12 var(--display);margin:0;letter-spacing:-.48px}
+.saga-parts ol{list-style:none;margin:0;padding:0;display:grid;flex:1;grid-auto-rows:1fr}
+.saga-parts li{border-bottom:1px solid #eedba222;gap:9px;padding:9px 0}
+#moments .saga-chapter{gap:clamp(10px,1vw,17px);flex:1;align-self:stretch;justify-content:start;text-align:left;min-width:0}
+.saga-chapter em{font:520 16px var(--display);color:#c7a76d;min-width:18px}
+.saga-chapter>div{position:relative;flex:none;width:clamp(76px,6.25vw,125px);border:1px solid #d8be8559;aspect-ratio:1.63;border-radius:6px;overflow:hidden}
+.saga-chapter img{display:block;width:100%;height:100%;object-fit:cover}
+.saga-chapter i{position:absolute;inset:0;display:grid;place-items:center;background:#06121188;color:#ffecb9;opacity:0;transition:opacity .23s}
+.saga-chapter:hover i,.saga-chapter:focus-visible i{opacity:1}
+.saga-chapter strong,.saga-row strong{font:550 clamp(18px,1.42vw,26px)/1.1 var(--display);display:block;letter-spacing:-.18px}
+.saga-chapter small{display:block;color:#acbcb1;margin-top:6px;font-size:12px;font-weight:540}
+.saga-parts .bm-keep{border:none;background:transparent;color:#b3bfb4;flex:none;width:31px;height:31px}
+.saga-shelf{margin-top:36px}
+.saga-shelf h3{display:flex;align-items:center;gap:19px;margin-bottom:17px}
+.saga-shelf h3:after{content:"";height:1px;background:linear-gradient(90deg,#e2c08250,#e2c08200);flex:1}
+.saga-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.37vw,26px)}
+#moments .saga-row button{width:100%;min-width:0;min-height:136px;aspect-ratio:1.39;flex-direction:column;align-items:start;justify-content:space-between;padding:13px 15px 17px;text-align:left}
+.saga-row button:after{background:linear-gradient(#06121169,transparent 43%,#08140ef5)}
+.saga-row button img{transition:transform .74s}
+.saga-row button:hover img{transform:scale(1.062)}
+#moments .saga-row button[aria-pressed=true]{border-color:#efc77c;box-shadow:0 0 0 2px #debf755c}
+.saga-row strong{font-size:clamp(18px,1.54vw,27px);text-shadow:0 2px 5px #000;line-height:1.03;text-wrap:balance}
+.saga-row button span{display:inline-flex;align-items:center;gap:7px;padding:5px 9px;border-radius:20px;background:#0d1b19dc;border:1px solid #eeddb04a;color:#ffedc9;font-size:11.5px}
+.saga-row button span svg,.saga-new svg{color:#f0c781}
+.saga-new{color:#bdcabc;font-size:15px;gap:13px;line-height:1.45}
+.saga-hero.has-glass{background:none;border:none;box-shadow:none;border-radius:0;justify-content:start}
+.has-glass .saga-story{padding:0;margin-bottom:21px;order:-1}
+#moments .has-glass .saga-story h2{margin:9px 0 8px}
+#moments .has-glass .saga-story p{max-width:720px}
+.has-glass .cover-act{margin-top:18px}
+.year-glass{--split:47%;min-height:240px;flex:1;aspect-ratio:2.2;width:100%;box-shadow:none}
+.year-glass .earlier{clip-path:inset(0 calc(100% - var(--split)) 0 0);z-index:-1}
+.years-tags,.years-stats{position:absolute;left:clamp(12px,1.37vw,23px);right:clamp(12px,1.37vw,23px);font-size:13px;font-weight:710;color:#fff1d5;text-shadow:0 1px 5px #06120c80}
+.years-tags{justify-content:space-between;top:16px}
+.years-tags span{background:#0c1919da;border:1px solid #f2d98c62;border-radius:5px;padding:6px 11px}
+.years-stats{bottom:0;left:0;right:0;padding:30px clamp(12px,1.37vw,23px) 15px;gap:15px;background:linear-gradient(transparent,#051210d9);font-weight:500}
+.years-stats span{display:flex;align-items:center;gap:5px}
+.years-stats span:nth-child(3){margin-left:auto}
+.years-stats svg{color:#ffdb9e}
+.years-needle{position:absolute;top:0;bottom:0;left:var(--split);width:2px;transform:translateX(-50%);background:#ffedbb;box-shadow:0 1px 6px #0009}
+.years-needle span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;gap:0;width:42px;height:42px;border-radius:50%;background:#172b27;color:#ffdea0;border:2px solid #ffdf99;box-shadow:0 2px 12px #0008}
+#years-range{position:absolute;width:100%;height:100%;margin:0;inset:0;appearance:none;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#years-range::-webkit-slider-thumb{appearance:none;width:1px;height:48px}
+.year-glass:focus-within{outline:2px solid #f3cf7a;outline-offset:-4px}
+.years-picker{justify-content:space-between;gap:6px;margin-top:11px}
+#moments .years-picker button{font-size:12.5px;border-radius:6px;color:#c5d3c7;flex:1;gap:6px;white-space:nowrap;padding:9px 5px;background:#f5e1b10a}
+#moments .years-picker button[aria-pressed=true]{background:#e8c98c22;color:#ffdd9d;box-shadow:inset 0 0 0 1px #ffdc9366}
+.years-picker small{font-size:11px;opacity:.82}
+.cover-plate.art-orrery{object-position:50% 45%}
+.cover-plate.art-borealis{object-position:50% 31%}
+@media(max-width:1250px){
+ .saga-lede{grid-template-columns:minmax(0,1.75fr) minmax(345px,1fr);gap:25px}
+ .saga-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .saga-parts header span{font-size:12px}
+ .years-stats{font-size:12px;gap:9px}
+ #moments .years-picker button{font-size:12px}
+ .years-picker svg{display:none}
+}
+@media(max-width:1050px){
+ .saga-lede{grid-template-columns:minmax(0,1.6fr) minmax(296px,1fr);gap:20px}
+ .saga-parts .saga-chapter em{display:none}
+ .saga-parts li{gap:5px}
+ .saga-chapter small{font-size:11px}
+ .saga-chapter>div{width:67px}
+ .saga-story{padding:22px}
+ .saga-parts header span{max-width:135px;text-align:right}
+ #moments .saga-story h2{font-size:36px}
+ .years-stats span:nth-child(even){display:none}
+ #moments .years-picker button{padding-inline:3px;font-size:11.5px;gap:4px}
+ #moments .saga-row button{padding:11px}
+}
+@media(min-width:781px) and (max-width:925px){
+ #moments .book-nav{gap:16px}
+ #moments .book-nav button{font-size:13px}
+ #moments .book-end{gap:10px}
+ #moments .bm-town svg{display:none}
+}
+@media(max-width:850px){
+ .saga-lede{display:block}
+ .saga-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .saga-hero{min-height:450px}
+ .saga-hero.has-glass{min-height:0}
+ .year-glass{aspect-ratio:1.83;flex:none}
+ .saga-parts{margin-top:25px}
+ .saga-parts header{padding-bottom:11px}
+ .saga-parts header span{max-width:none}
+ .saga-parts .saga-chapter em{display:block}
+ .saga-chapter>div{width:85px}
+ .saga-parts li{gap:11px}
+ .saga-chapter strong{font-size:20px}
+ #moments .saga-chapter{gap:15px}
+ .years-stats span:nth-child(even){display:flex}
+ #moments .years-picker button{padding:10px 5px;font-size:12px;gap:6px}
+ .years-picker small{display:inline}
+ .saga-shelf{margin-top:25px}
+}
+@media(max-width:620px){
+ #moments .book-nav button{font-size:13px;gap:5px}
+ #moments .book-nav button svg{display:none}
+ .saga-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .saga-hero{min-height:420px}
+ .saga-scene{object-fit:cover;height:75%}
+ .saga-hero:not(.has-glass):after{background:linear-gradient(transparent 18%,#0b19185c 39%,#0b1918 70%)}
+ .saga-story{padding:18px 16px}
+ #moments .saga-story h2{font-size:32px;margin:8px 0 10px}
+ #moments .saga-story p{font-size:14px;line-height:1.42}
+ .saga-story .cover-act{gap:8px;margin-top:15px}
+ .saga-story .cover-act small{font-size:11px;margin:0}
+ .year-glass{aspect-ratio:1.32;min-height:0}
+ .years-tags{font-size:11px;top:10px}
+ .years-tags span{padding:5px 7px}
+ .years-stats{font-size:11px;padding-bottom:11px;gap:7px}
+ .years-stats span{gap:4px}
+ .years-stats span:nth-child(even){display:none}
+ .years-needle span{width:36px;height:36px}
+ #moments .years-picker button{font-size:11.5px;gap:3px;flex-direction:column;padding:7px 4px}
+ .years-picker small{display:inline;font-size:10px}
+ .saga-shelf h3,.saga-parts h3{font-size:26px}
+ .saga-parts header span{font-size:11px}
+ #moments .saga-chapter{gap:9px}
+ .saga-chapter strong{font-size:17px}
+ .saga-chapter em{font-size:14px;min-width:14px}
+ .saga-chapter>div{width:68px}
+ .saga-row strong{font-size:17.5px}
+ #moments .saga-row button{min-height:130px;width:100%;aspect-ratio:1.19}
+}
+@media(min-width:851px) and (max-width:990px){
+ .years-picker svg{display:none}
+ .years-tags{font-size:11px}
+ .years-tags span{padding-inline:6px}
+ .saga-story .cover-act{gap:7px}
+}
+@media(max-width:375px){
+ #moments .book-nav button{font-size:12px}
+ .saga-story .cover-act small{display:none}
+ .saga-parts header span{max-width:136px}
+ .saga-chapter>div{width:58px}
+ .saga-parts .saga-chapter em{display:none}
+ #moments .years-picker button{font-size:10.5px}
+}
+@media(prefers-reduced-motion:reduce){.saga-scene{animation:none}.saga-row img{transition:none}}

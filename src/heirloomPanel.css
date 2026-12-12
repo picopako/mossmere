@@ -1,0 +1,49 @@
+.orchard-yield,.fruit-profile,.orchard-pair{display:flex;align-items:center;margin:8px 0 11px;padding:12px 5px;border:1px solid #d5b37454;border-radius:10px;background:radial-gradient(ellipse at 44% 5%,#2c4a3d,#142924 95%)}
+.orchard-yield>div{flex:1;text-align:center}
+.orchard-yield>div+div{border-left:1px solid #d7be882e}
+.orchard-yield strong,.fruit-profile strong{display:block;font:600 23px/1.06 var(--display);color:#f0d6a5}
+.orchard-yield small,.fruit-profile small,.fruit-row small,.fruit-memory small{display:block;margin-top:4px;font:580 12.5px/1.32 var(--body);color:#c3cbb8}
+.orchard-yield>div:last-child strong,.fruit-row em,.fruit-memory button{color:#add8ad}
+.inside p.fruit-caption{font:540 13px/1.47 var(--body);color:#d0d0bc;margin:9px 0}
+.fruit-profile{gap:11px;padding:12px 10px}
+.fruit-profile strong{font-size:20px}
+.fruit-profile>b{margin-left:auto;text-align:right;font-size:16px;color:#bcdba9}
+.pomum{width:48px;height:auto;filter:drop-shadow(1px 3px 3px #08110c70)}
+.fruit-profile .pomum{width:59px}
+.orchard-pair{justify-content:center;min-height:118px;background:radial-gradient(ellipse at 50% 48%,#39513b,#152722)}
+.orchard-pair .pomum{width:82px;transform:rotate(-12deg)}
+.orchard-pair .pomum+.pomum{margin-left:-3px;transform:rotate(13deg)}
+.fruit-date{display:flex;gap:7px;align-items:center;color:#ccceb8;font-size:13px;margin:5px 0 7px}
+.fruit-date svg,.fruit-date i,.fruit-row>svg:last-child{color:var(--gold)}
+.fruit-row{width:100%;justify-content:start;text-align:left;gap:10px;padding:10px 2px;border-bottom:1px solid #d5b37435}
+.fruit-row:hover{background:#edc88c09}
+.fruit-row span{min-width:0;overflow-wrap:anywhere;flex:1}
+.fruit-row b,.fruit-memory b{display:block;font:600 18px/1.16 var(--display);color:#ffe3b0}
+.fruit-row:hover b{color:#fff5db}
+.fruit-row em{display:block;font:640 12px/1.3 var(--body);margin-top:3px}
+.fruit-past .pomum{filter:grayscale(.76)}
+.fruit-past em{color:#e6af94}
+.fruit-ledger{border-collapse:collapse;width:100%;font:580 12.5px/1.36 var(--body);font-variant-numeric:tabular-nums}
+.fruit-ledger td,.fruit-ledger th{text-align:right;padding:9px 4px;border-bottom:1px solid #ccb5822b}
+.fruit-ledger thead th{font-size:11.5px;color:#cfc7a8}
+.fruit-ledger th:first-child{text-align:left;padding-left:0}
+.fruit-ledger :is(td,th):last-child{padding-right:0}
+.fruit-ledger td:last-child{color:#aed9b2}
+.fruit-ledger button{text-align:left;overflow-wrap:anywhere;gap:3px;font-size:13px}
+.fruit-ledger button svg{color:var(--gold)}
+.fruit-memory{display:flex;position:relative;align-items:flex-start;gap:10px;padding:8px 0}
+.fruit-memory>span{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#254139;color:#dabb80;border:1px solid #c7a76c70;flex-shrink:0}
+.fruit-memory:not(:last-child):after{content:'';position:absolute;top:35px;left:13px;bottom:-8px;width:1px;background:#bea87040}
+.fruit-memory small{margin:0 0 4px;font-size:12px}
+.inside .fruit-memory p{font-size:13.5px;line-height:1.44;margin:4px 0}
+.fruit-memory button{font:680 13px var(--body);gap:5px;padding:4px 0}
+.fruit-memory button:hover{color:#ffe5b0}
+@media(max-width:360px){
+ .fruit-profile{gap:7px;padding-inline:6px}
+ .fruit-profile .pomum{width:43px}
+ .fruit-ledger td,.fruit-ledger th{padding-inline:2px}
+ .fruit-ledger button,.fruit-ledger thead th{font-size:11px}
+}
+.orchard-more summary{cursor:pointer;color:#e5c28a;font:680 13px var(--body);padding:12px 2px}
+.orchard-more summary:hover{color:#fff1cc}
+.orchard-more summary:focus-visible{outline:2px solid #f0d38d;outline-offset:2px}
